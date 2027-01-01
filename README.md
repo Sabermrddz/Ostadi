@@ -11,15 +11,25 @@ Arabic and French, RTL first, DZD only, Next.js App Router + Supabase-shaped Pos
 
 ## Screenshots
 
+### Arabic landing page
+The public home page in Arabic, with a full RTL layout, hero section, live marketplace stats, pricing, FAQ and signup call-to-action.
+
 ![Ostadi — Arabic landing page](docs/screenshots/home-ar.jpg)
 
-| Marketplace search | Teacher profile |
-| --- | --- |
-| ![Marketplace search](docs/screenshots/teachers-ar.jpg) | ![Public teacher profile](docs/screenshots/teacher-profile-ar.jpg) |
-| **Teacher dashboard** | **Admin panel** |
-| ![Teacher dashboard](docs/screenshots/dashboard-ar.jpg) | ![Admin panel](docs/screenshots/admin-ar.jpg) |
-| **Signup wizard** | **French landing page** |
-| ![Teacher signup](docs/screenshots/signup-ar.jpg) | ![French landing page](docs/screenshots/home-fr.jpg) |
+### Marketplace search
+Families can search verified teachers by subject, level, wilaya, price and lesson mode, then compare ratings and profiles.
+
+![Marketplace search](docs/screenshots/teachers-ar.jpg)
+
+### Teacher profile and trial booking
+Each public teacher profile shows verification status, subjects, levels, offers, reviews and a trial-session booking form.
+
+![Public teacher profile](docs/screenshots/teacher-profile-ar.jpg)
+
+### Teacher dashboard
+The teacher workspace brings together today's sessions, pending bookings, monthly revenue, student counts and a six-month revenue chart.
+
+![Teacher dashboard](docs/screenshots/dashboard-ar.jpg)
 
 All screenshots are captured from the running app using the seeded demo data.
 
